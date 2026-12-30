@@ -6,14 +6,14 @@
     "jsx": "react-jsx",
     "strict": true,
     "skipLibCheck": true,
-    "ignoreDeprecations": "6.0",
+    "resolveJsonModule": true,
+    "allowImportingTsExtensions": true,
+    "noEmit": true,
     "types": ["node", "vite/client"]
   },
   "include": [
     "src",
-    "vite.config.mts",
-    "scripts",
-    "index.html",
-    "server.cjs"
-, "public/data/projects.ts"  ]
+    "scripts/*.ts",
+    "vite.config.mts"
+  ]
 }
