@@ -198,10 +198,11 @@ export const projects: Project[] = [
     ],
     type: 'project',
     url: 'https://poppythorn.nl',
-    images: [{ src: '/images/projects/poppythorn/welcome.png', description: 'Home screen' }],
+    images: [{ src: '/images/projects/poppythorn/welcome.jpg', description: 'Home screen — Welcome to Sadiphus with navigation to Characters, Stories, Map, and Timeline' }],
     projectImages: [
-      { src: '/images/projects/poppythorn/3d-view.png', description: '3D view of the world created with React Three Fiber' },
-      { src: '/images/projects/poppythorn/content.png', description: 'Encyclopedia content page, this example shows a country page' },
+      { src: '/images/projects/poppythorn/3d-view.jpg', description: 'Interactive 3D map of Sadiphus created with React Three Fiber, featuring search, layers, and detail levels' },
+      { src: '/images/projects/poppythorn/content.jpg', description: 'Encyclopedia content page — country article with table of contents, infobox, and backlinks' },
+      { src: '/images/projects/poppythorn/character.jpg', description: 'Encyclopedia character page — tabbed lore sections, artwork, and character details' },
     ],
   },
   {
@@ -224,11 +225,12 @@ export const projects: Project[] = [
     ],
     type: 'project',
     url: 'https://media.yourivanbaal.nl',
-    images: [{ src: '/images/projects/sielfavs/games.webp', description: 'Games Overview - Steam stats and achievement tracking' }],
+    images: [],
     projectImages: [
-      { src: '/images/projects/sielfavs/game-analysis.webp', description: 'Game Analysis - Detailed statistics and progress for games that I have played' },
-      { src: '/images/projects/sielfavs/games.webp', description: 'Games Library - Collection of my favourite games and games that I am currently playing' },
-      { src: '/images/projects/sielfavs/music.webp', description: 'Music Collection - Collection of my favourite music' },
+      { src: '/images/projects/sielfavs/home.jpg', description: 'Frontpage — overview of the media library with a shuffled mix of favourites across all categories' },
+      { src: '/images/projects/sielfavs/games.jpg', description: 'Games Library — collection of my favourite games and games that I am currently playing' },
+      { src: '/images/projects/sielfavs/game-analysis.png', description: 'Steam Stats — detailed playtime, genre breakdown, and achievement statistics' },
+      { src: '/images/projects/sielfavs/music.jpg', description: 'Music Collection — favourite music videos, game soundtracks, and anime soundtracks' },
     ],
   }
 ];
